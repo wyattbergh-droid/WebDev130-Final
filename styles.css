@@ -67,7 +67,7 @@ a:focus-visible {
     font-size: larger;
 }
 
-/*=======Navbar=======*/
+/*---------Navbar---------*/
 
 nav {
     position: sticky;
@@ -94,18 +94,203 @@ nav a {
     font-weight: 500;
 }
 
-/*Header*/
-header h1 {
-    font-weight: bolder;
-    font-size: 3rem;
-    text-align: center;
-    text-wrap-style: balance;
+nav a:hover,
+nav a:focus-visible {
+  color: var(--color-accent);
+  text-decoration: none;
 }
 
-header p {
-    font-size: 1rem;
-    font-weight: bold;
-    text-align: center;
-    color: var(--color-text-muted);
-    text-shadow: var(--shadow);
+/* LinkedIn and GitHub icon in the nav */
+nav .fa-linkedin {
+  font-size: 1.4rem;
+  vertical-align: middle;
+}
+nav .fa-github {
+  font-size: 1.4rem;
+  vertical-align: middle;
+}
+
+header{
+    display: flex;
+    flex-direction: row;
+}
+
+header div{
+    margin: 2rem;
+}
+
+.name-title {
+  font-size: clamp(2.25rem, 6vw, 3.5rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: var(--space-sm);
+}
+
+.name-tag {
+  margin: 0;
+  font-size: 1.15rem;
+  color: var(--color-accent);
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+img {
+    border-radius: 100px;
+    float: right;
+    width: 20%;
+
+}
+
+/* ---------- Main content ---------- */
+main {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: var(--space-xl) var(--space-md);
+  display: grid;
+  gap: var(--space-lg);
+}
+
+main section {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: var(--space-lg);
+}
+
+main h2 {
+  font-size: 1.5rem;
+  padding-bottom: var(--space-sm);
+  border-bottom: 2px solid var(--color-accent);
+  display: inline-block;
+}
+
+/* ---------- About ---------- */
+#about p {
+  margin: 0;
+  color: var(--color-text-muted);
+}
+
+/* ---------- Skills ---------- */
+/* "Certifications" and "Skills:" labels */
+#skills p {
+  margin: var(--space-md) 0 var(--space-sm);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+#skills .fa-square-check {
+  color: var(--color-accent);
+  margin-left: var(--space-xs);
+}
+
+/* Skill lists displayed as tags */
+#skills ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+#skills li {
+  background: var(--color-accent-soft);
+  color: var(--color-text);
+  padding: var(--space-xs) var(--space-md);
+  border-radius: 999px;
+  font-size: 0.9rem;
+}
+
+/* ---------- Projects ---------- */
+#projects ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-sm);
+}
+
+#projects a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-md);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  color: var(--color-text);
+  font-weight: 500;
+}
+
+#projects a:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+  text-decoration: none;
+}
+
+
+
+/* ---------- Footer ---------- */
+footer {
+  text-align: center;
+  padding: var(--space-xl) var(--space-md);
+  border-top: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-text-muted);
+}
+
+footer h3 {
+  color: var(--color-text);
+  font-size: 1.25rem;
+}
+
+footer p {
+  margin: var(--space-sm) 0;
+}
+
+footer ul {
+  list-style: none;
+  margin: var(--space-md) 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: var(--space-md);
+}
+
+footer ul a {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-sm) var(--space-md);
+  border: 1px solid var(--color-accent);
+  border-radius: var(--radius);
+  font-weight: 500;
+}
+
+footer ul a:hover{
+  background: var(--color-accent);
+  color: var(--color-surface);
+  text-decoration: none;
+}
+
+footer p:last-child {
+  font-size: 0.85rem;
+  margin-top: var(--space-lg);
+}
+
+/* ---------- Small screens ---------- */
+@media (max-width: 600px) {
+  nav ul {
+    gap: var(--space-md);
+  }
+
+  main section {
+    padding: var(--space-md);
+  }
+
+  footer ul {
+    flex-direction: column;
+    align-items: center;
+  }
 }
