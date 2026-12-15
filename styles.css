@@ -1,0 +1,111 @@
+/*
+Author: Wyatt Bergh
+Class: CIS-130
+*/
+:root {
+    /* Base colors */
+    --color-bg: #FAFAF9;
+    --color-surface: #FFFFFF;
+    --color-text: #1C1F26;
+    --color-text-muted: #5B6170;
+    --color-border: #E4E4E7;
+
+    /* Accent: swap this for your field */
+    --color-accent: #2aaaf4;
+    --color-accent-hover: #05a8d1;
+    --color-accent-soft: #DBEAFE;
+    /* tag and highlight backgrounds */
+
+    /* Typography */
+    --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    --font-size-base: 1rem;
+    --line-height: 1.6;
+
+    /* Spacing */
+    --space-xs: 0.25rem;
+    --space-sm: 0.5rem;
+    --space-md: 1rem;
+    --space-lg: 2rem;
+    --space-xl: 4rem;
+
+    /* Shape and depth */
+    --radius: 8px;
+    --shadow: 0 1px 3px rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+/*reset and base settings*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 4.5rem;
+    /*keeps section title visible under the stick nav*/
+}
+
+/*=======background, body, and links=========*/
+body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-sans);
+    font-size: var(--font-size-base);
+    line-height: var(--line-height);
+}
+
+a {
+    color: var(--color-accent);
+    text-decoration: none;
+}
+
+a:hover,
+a:focus-visible {
+    color: var(--color-accent-hover);
+    text-decoration: underline;
+    font-size: larger;
+}
+
+/*=======Navbar=======*/
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: var(--color-surface);
+    border-bottom: 1px solid var(--color-border);
+    margin-bottom: var(--space-xl);
+}
+
+nav ul {
+    list-style: none;
+    margin: 0 auto;
+    padding: var(--space-md);
+    max-width: var(--max-width);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: var(--space-lg);
+}
+
+nav a {
+    color: var(--color-text-muted);
+    font-weight: 500;
+}
+
+/*Header*/
+header h1 {
+    font-weight: bolder;
+    font-size: 3rem;
+    text-align: center;
+    text-wrap-style: balance;
+}
+
+header p {
+    font-size: 1rem;
+    font-weight: bold;
+    text-align: center;
+    color: var(--color-text-muted);
+    text-shadow: var(--shadow);
+}
